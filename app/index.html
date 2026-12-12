@@ -11,7 +11,7 @@
 <body>
 <header class="topo">
   <button id="btnMenu" aria-label="Abrir menu" aria-expanded="false">☰</button>
-  <div class="marca"><img src="../marca/logo.svg" alt="" width="34" height="34"><div><strong>BASTIDOR</strong> <span>PRONTO</span><small id="igrejaNome"></small></div></div>
+  <div class="marca"><img id="logoIgreja" src="../marca/logo.svg" alt="" width="34" height="34"><span id="iniciaisIgreja" class="iniciais" style="display:none"></span><div><strong>BASTIDOR</strong> <span>PRONTO</span><small id="igrejaNome"></small></div></div>
   <span class="selo-demo">DEMO · dados fictícios</span>
 </header>
 
@@ -25,6 +25,8 @@
   <a href="#ocorrencias" data-view="ocorrencias">Ocorrências</a>
   <p class="grupo">Equipe</p>
   <a href="#voluntarios" data-view="voluntarios">Voluntários por ministério</a>
+  <p class="grupo">Sua igreja</p>
+  <a href="#configuracoes" data-view="configuracoes">Configurações / personalizar</a>
   <button id="btnReset" type="button">Reiniciar demonstração</button>
 </nav>
 <div id="veu"></div>
