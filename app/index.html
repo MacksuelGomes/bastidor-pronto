@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bastidor Pronto — demonstração</title>
+<meta name="description" content="Escala, checklist pré-live e roteiro do culto para equipes de mídia de igrejas e eventos. Demonstração com dados fictícios.">
+<link rel="icon" href="../marca/logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <button id="btnMenu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  <div class="marca"><img src="../marca/logo.svg" alt="" width="34" height="34"><div><strong>BASTIDOR</strong> <span>PRONTO</span><small id="igrejaNome"></small></div></div>
+  <span class="selo-demo">DEMO · dados fictícios</span>
+</header>
+
+<nav id="menu" aria-label="Menu principal">
+  <p class="grupo">Operação</p>
+  <a href="#painel" data-view="painel">Painel do próximo culto</a>
+  <a href="#escala" data-view="escala">Escala da equipe</a>
+  <a href="#checklist" data-view="checklist">Checklist pré-live</a>
+  <p class="grupo">Durante o culto</p>
+  <a href="#roteiro" data-view="roteiro">Roteiro com tempos</a>
+  <a href="#ocorrencias" data-view="ocorrencias">Ocorrências</a>
+  <p class="grupo">Equipe</p>
+  <a href="#voluntarios" data-view="voluntarios">Voluntários</a>
+  <button id="btnReset" type="button">Reiniciar demonstração</button>
+</nav>
+<div id="veu"></div>
+
+<main id="app" tabindex="-1"></main>
+
+<footer>
+  <p><strong>Bastidor Pronto</strong> — escala, checklist e roteiro para a mídia não apagar incêndio no domingo.</p>
+  <p>© 2026 Ascensão Empreendedora. Todos os direitos reservados. Bastidor Pronto é um produto Ascensão Empreendedora.</p>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
