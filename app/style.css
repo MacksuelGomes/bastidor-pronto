@@ -36,3 +36,10 @@ label.item.feito span{color:var(--mut);text-decoration:line-through}
 textarea,input[type=text]{width:100%;padding:.65rem;border:1px solid var(--line);border-radius:.6rem;font:inherit}
 footer{max-width:980px;margin:0 auto;padding:1rem .9rem 2rem;color:var(--mut);font-size:.82rem;border-top:2px solid var(--gold)}
 @media(min-width:860px){#btnMenu{display:none}#menu{transform:none;width:250px}main,footer{margin-left:250px}.topo{padding-left:266px}}
+.chips{display:flex;gap:.45rem;overflow-x:auto;padding:.2rem 0 .7rem;-webkit-overflow-scrolling:touch}
+.chip{flex:0 0 auto;background:#fff;border:1px solid var(--line);color:var(--navy);border-radius:99px;padding:.42rem .8rem;font:inherit;font-size:.82rem;font-weight:600;cursor:pointer}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+h2.min{border-left:4px solid var(--gold);padding-left:.55rem;margin-top:1.6rem}
+h2.min .contagem{color:var(--mut);font-size:.78rem;font-weight:600}
+h3.subgrupo{font-size:.92rem;color:var(--navy2);margin:1rem 0 .2rem}
+.alerta-card{border-color:#f3b3b3;background:#fff5f5}
