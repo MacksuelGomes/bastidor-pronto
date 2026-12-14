@@ -3,38 +3,37 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bastidor Pronto — demonstração</title>
-<meta name="description" content="Escala, voluntários e checklists por ministério para a igreja inteira — mídia, louvor, recepção, infantil e mais. Demonstração com dados fictícios.">
+<title>Bastidor Pronto — central do culto</title>
+<meta name="description" content="Escala sem conflito, confirmação guiada, checklist por ministério, roteiro ao vivo, voluntários, equipamentos e relatórios para a igreja inteira.">
 <link rel="icon" href="../marca/logo.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="topo">
   <button id="btnMenu" aria-label="Abrir menu" aria-expanded="false">☰</button>
-  <div class="marca"><img id="logoIgreja" src="../marca/logo.svg" alt="" width="34" height="34"><span id="iniciaisIgreja" class="iniciais" style="display:none"></span><div><strong>BASTIDOR</strong> <span>PRONTO</span><small id="igrejaNome"></small></div></div>
-  <span class="selo-demo">DEMO · dados fictícios</span>
+  <div class="marca"><span id="iniciaisIgreja" class="iniciais">BP</span><div><strong>BASTIDOR</strong> <span>PRONTO</span><small id="igrejaNome"></small></div></div>
+  <span class="selo" id="seloProntidao" title="Prontidão do próximo culto">—</span>
 </header>
-
 <nav id="menu" aria-label="Menu principal">
   <p class="grupo">Operação</p>
-  <a href="#painel" data-view="painel">Painel do próximo culto</a>
-  <a href="#escala" data-view="escala">Escala da igreja toda</a>
-  <a href="#checklist" data-view="checklist">Checklists por área</a>
+  <a href="#hoje" data-view="hoje">Hoje · central do culto</a>
+  <a href="#escala" data-view="escala">Escala inteligente</a>
+  <a href="#confirmacoes" data-view="confirmacoes">Confirmações</a>
+  <a href="#checklist" data-view="checklist">Checklist por ministério</a>
   <p class="grupo">Durante o culto</p>
-  <a href="#roteiro" data-view="roteiro">Roteiro com tempos</a>
-  <a href="#ocorrencias" data-view="ocorrencias">Ocorrências</a>
+  <a href="#roteiro" data-view="roteiro">Roteiro ao vivo</a>
+  <a href="#ocorrencias" data-view="ocorrencias">Ocorrências e equipamentos</a>
   <p class="grupo">Equipe</p>
-  <a href="#voluntarios" data-view="voluntarios">Voluntários por ministério</a>
+  <a href="#voluntarios" data-view="voluntarios">Voluntários</a>
+  <a href="#relatorios" data-view="relatorios">Relatórios e gráficos</a>
   <p class="grupo">Sua igreja</p>
-  <a href="#configuracoes" data-view="configuracoes">Configurações / personalizar</a>
-  <button id="btnReset" type="button">Reiniciar demonstração</button>
+  <a href="#guia" data-view="guia">Guia, personalizar e backup</a>
+  <button id="btnReset" type="button">Reiniciar com dados de exemplo</button>
 </nav>
 <div id="veu"></div>
-
 <main id="app" tabindex="-1"></main>
-
 <footer>
-  <p><strong>Bastidor Pronto</strong> — escala, voluntários e checklists para a igreja inteira servir sem improviso no domingo.</p>
+  <p><strong>Bastidor Pronto</strong> — a central do culto para a igreja inteira servir sem improviso. Dados salvos neste aparelho; faça backup na aba Guia.</p>
   <p>© 2026 Ascensão Empreendedora. Todos os direitos reservados. Bastidor Pronto é um produto Ascensão Empreendedora.</p>
 </footer>
 <script src="js/data.js"></script>
